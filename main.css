@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    font-family : Arial, sans-serif;
+    color:#222;
+    background: #f7f7f7;
+}
+
+.site-header{ 
+    background: color #4b1f7a;
+    color:white;
+    padding:1.25rem;
+}
+
+.site-header h1, 
+.site-header p{ 
+    margin: 0;
+}
+.page { 
+    max-width:900px;
+    margin:0 auto;
+    padding: 1.5 rem;
+
+}
+.summary-card,
+.issue-card{ 
+    background-color: white;
+    border:1px solid #d9d9d9;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+.summary-card p{
+    font-size: 2rem;
+    font-weight: bold;
+    color: #4b1f7a;
+}
+.status { 
+    font-weight: bold;
+
+}
+.in-progress{
+    color:#4b1f7a;
+}
+.received { 
+    color:#555;
+}.resolved{ 
+    color:#2e7d32;
+}.summary-card {
+    width: 40%;
+}
